@@ -13,6 +13,11 @@ fn main() {
 
     let levels = ["300", "100", "200", "200", "100"];
 
+    println!("Student Name, Matric. Number, Department, Level");
+
+for i in 0..5 {
+    println!("{}, {}, {}, {}", names[i], matric_numbers[i], departments[i], levels[i]);
+}
     
     
     let mut file = std::fs::File::create("student_table.csv")
